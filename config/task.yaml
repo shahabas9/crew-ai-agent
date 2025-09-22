@@ -1,0 +1,18 @@
+research_task:
+  description: >
+    Find 5-7 interesting and recent facts about {topic} as of year 2025.
+  expected_output: >
+    A bullet list of 5-7 well-researched facts
+
+blog_task:
+  description: >
+    Write a detailed blog post (1000-1500 words) about {topic}, using the research facts.
+    The post should be engaging, professional, and structured with clear sections.
+    Include: 
+    - An introduction
+    - Separate sections for Fine-tuning, RAG, and Agentic AI
+    - A comparison section
+    - A conclusion with forward-looking insights
+  expected_output: >
+    A long-form blog article (1000-1500 words)
+    
